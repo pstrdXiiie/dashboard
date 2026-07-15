@@ -1,4 +1,5 @@
-import '@/app/ui/global.css';
+// @ts-ignore: CSS module types are not defined in this project setup
+import './ui/global.css';
 import { inter } from './ui/fonts';
 
 export default function RootLayout({
